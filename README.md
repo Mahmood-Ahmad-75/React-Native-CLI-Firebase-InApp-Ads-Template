@@ -1,0 +1,1 @@
+# React-Native-CLI-Firebase-InApp-Ads-Template

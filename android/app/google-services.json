@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "571432976791",
+    "project_id": "cli-firebase-template",
+    "storage_bucket": "cli-firebase-template.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571432976791:android:9cba154b169c94334cc4d2",
+        "android_client_info": {
+          "package_name": "com.react_native_firebase_ads_template"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCr_NR1TRySsDYNw21A0ojmPfJhrNGsuDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
